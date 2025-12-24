@@ -1,0 +1,13 @@
+def reverse(n):
+    out=0
+    while n>0:
+        rem=n%10
+        fact=10while rem>0:
+            fact=fact*rem
+            rem*rem-1
+        out=out+fact
+        n=n//10
+    if a==out:
+        return "strong number"
+    else:
+        return "not a strong number"
